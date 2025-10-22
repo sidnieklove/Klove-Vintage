@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kurv · KLOVE Vintage</title>
+  <meta name="description" content="Håndplukket, eksklusivt vintage – KLOVE gør det nemt at finde de bedste fund og samle flere køb i én ordre med én porto." />
+  <meta name="author" content="KLOVE Vintage" />
+  <link rel="canonical" href="https://example.com/kurv" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kurv · KLOVE Vintage" />
+  <meta property="og:description" content="Håndplukket, eksklusivt vintage – KLOVE gør det nemt at finde de bedste fund og samle flere køb i én ordre med én porto." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/placeholder.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml"/>
+
+  <!-- Webfont (Inter as Helvetica-like) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/cart.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="KLOVE Vintage forside">
+      <span class="logo">KLOVE</span><span class="logo-sub">Vintage</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" class="primary">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">Om</a>
+      <a href="contact.html">Kontakt</a>
+      <a href="cart.html" class="cart-link" aria-label="Indkøbskurv"><span id="cart-count" class="badge">0</span> Kurv</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container prose">
+  <h1>Kurv</h1>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="cart-summary">
+    <p>Subtotal: <span id="subtotal">0 kr.</span></p>
+    <p>Porto (samlet): <span id="shipping">0 kr.</span></p>
+    <p><strong>Total: <span id="total">0 kr.</span></strong></p>
+    <button class="btn" id="checkout-btn">Gå til betaling</button>
+  </div>
+  <p class="tiny muted">Bemærk: Porto opkræves kun én gang uanset antal varer.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo big">KLOVE <span>Vintage</span></div>
+      <p class="muted">Håndplukket vintage, samlet i én kurv – én porto.</p>
+    </div>
+    <div>
+      <h3>Navigation</h3>
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">Om</a></li>
+        <li><a href="contact.html">Kontakt</a></li>
+        <li><a href="cart.html">Kurv</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Nyhedsbrev</h3>
+      <form class="newsletter" onsubmit="event.preventDefault(); alert('Tak – du er på listen!')">
+        <label for="email" class="sr-only">E-mail</label>
+        <input id="email" type="email" placeholder="din@email.dk" required />
+        <button type="submit">Tilmeld</button>
+      </form>
+    </div>
+  </div>
+  <p class="tiny muted">© 2025 KLOVE Vintage</p>
+</footer>
+
+<script>
+  document.getElementById('checkout-btn').addEventListener('click', () => {
+    alert('Demo: Her ville du blive sendt videre til betaling.');
+  });
+</script>
+</body></html>

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "p001",
+    "title": "Hugo Boss Blazer (S)",
+    "price": 400,
+    "category": "Jakker",
+    "size": "S",
+    "image": "assets/img/hugo.jpg",
+    "tags": ["y2k", "sort", "minimal"]
+  },
+  {
+    "id": "p002",
+    "title": "Karen Millen Jakke (M)",
+    "price": 480,
+    "category": "Jakker",
+    "size": "M",
+    "image": "assets/img/karen.jpg",
+    "tags": ["00er", "blazer", "grå"]
+  },
+  {
+    "id": "p003",
+    "title": "Polka Kjole (S)",
+    "price": 350,
+    "category": "Kjoler",
+    "size": "S",
+    "image": "assets/img/polka.jpg",
+    "tags": ["y2k", "kjole", "polka"]
+  },
+  {
+    "id": "p004",
+    "title": "Koprint Taske",
+    "price": 420,
+    "category": "Accessories",
+    "image": "assets/img/taske.jpg",
+    "tags": ["print", "ko", "00er"]
+  }
+]
